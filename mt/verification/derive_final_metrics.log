@@ -1,0 +1,21 @@
+Verified local +10 s and +264 s integrity, coherent/independent mixing, interpolated Table 2, refinement durations, and ion balance.
+{
+  "exact_peak_local_fraction": 0.916,
+  "exact_peak_local_amplitude": 0.10702690539662707,
+  "exact_peak_local_floor": 0.08399999999999996,
+  "sampled_peak_local_fraction": 0.9147277777777778,
+  "sampled_local_minimum": 0.10826714580579844,
+  "sampled_local_floor": 0.0852722222222222,
+  "sampled_surface_minimum": 0.5649686648651757,
+  "sampled_surface_floor": 0.553750605262644,
+  "independent_peak_local_amplitude": 0.29082445366868115,
+  "independent_sampled_surface_minimum": 0.7443336690869521
+}
+ depth_scale  gain  distance_norm  oxygen  dipole_only    dynamic     intact  dipole_delta_s  transport_delta_s
+        0.00   1.5           True     1.0   125.379601 125.526695 125.407183       -0.027582           0.119512
+        0.25   0.0           True     1.0   156.543649 156.704411 156.543649        0.000000           0.160761
+        0.25   1.5          False     1.0   156.830336 157.013559 157.160770       -0.330434          -0.147211
+        0.25   1.5           True     0.4   141.922553 142.023152 141.977674       -0.055121           0.045478
+        0.25   3.0           True     1.0   156.635374 156.804711 156.727794       -0.092420           0.076916
+        0.50   1.5           True     1.0   214.158156 216.024935 214.311259       -0.153103           1.713676
+Maximum new-run mass-balance residual: 5.2777447142352515e-14

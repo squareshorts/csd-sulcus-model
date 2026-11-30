@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Current computational materials; new DOI and deposit contributors pending confirmation. The supplied upstream software authors are retained here for attribution."
+title: "Dendritic structural dynamics in spreading depolarization: computational materials"
+type: software
+version: 0.7.2
+license: "MIT"
+abstract: "Surface electrodiffusion, structural recovery, passive dendritic transfer and source-mixing calculations for spreading depolarization."
+authors:
+  - family-names: "Pereira"
+    given-names: "Antonio"
+    orcid: "https://orcid.org/0000-0002-0808-1058"
+    affiliation: "Institute of Technology, Federal University of Para (UFPA)"
+    email: "apereira@ufpa.br"
+  - family-names: "Guedes"
+    given-names: "Rubem"
+    orcid: "https://orcid.org/0000-0002-2396-4019"
+    affiliation: "Department of Nutrition, Federal University of Pernambuco (UFPE)"
+    email: "guedes.rca@gmail.com"
+keywords:
+  - cortical spreading depolarization
+  - spreading depression
+  - sulcus
+  - tensor diffusion
+  - reaction diffusion
+  - computational neuroscience
+# Previous model record, distinct from this release: https://doi.org/10.5281/zenodo.21384241

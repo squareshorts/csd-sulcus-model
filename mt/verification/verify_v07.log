@@ -1,0 +1,8 @@
+Verified 29 primary simulations, 20 feedback-delay combinations, 10 refined transport conditions and 1008 area-preserving 10-Hz configurations.
+delay          0.0       5.0       10.0      15.0      30.0
+strength                                                   
+0.0       -0.033145 -0.033929 -0.034249 -0.033768 -0.028707
+1.0        3.153330  2.594801  1.102460  0.078346 -0.069841
+2.0        5.940144  4.958967  2.168569  0.180123 -0.107734
+4.0       10.554219  9.008728  4.104446  0.356726 -0.175383
+Native data files: 55

@@ -1,0 +1,1 @@
+These logs document a one-configuration execution check of each of the three previously supplied v07 simulation stages using a separate working copy. They are entry-point smoke tests, not full re-integrations of the archived stages. All ten new timing_refinement runs were fully integrated; their results are in csd_v06/results/v07/.

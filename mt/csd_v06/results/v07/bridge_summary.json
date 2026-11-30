@@ -1,0 +1,22 @@
+{
+  "cable_scenarios_10hz": 1008,
+  "neck_min": 0.04386471764697959,
+  "neck_max": 0.799802790323028,
+  "volume_min": 1.0025322841525854,
+  "volume_max": 1.435462737998994,
+  "gmin": 0.025138543009418295,
+  "gmedian": 0.8130427022917319,
+  "gmax": 0.9992517830881462,
+  "min_mixed_peak": 0.29082445366868115,
+  "silent_bound": 0.2898275349237887,
+  "min_surface_mixture": 0.7443336690869521,
+  "max_surface_fraction": 0.44624939473735614,
+  "surface_silent_bound": 0.7441442099906737,
+  "local_repolarization_s": 204.3,
+  "local_age_repolarization_s": 121.55000000000001,
+  "local_m_at_repolarization": 0.4773789212555676,
+  "local_mixture_min_at_repolarization": 0.706622047014362,
+  "local_m_at_morphology_recovery": 0.6975281452348921,
+  "max_balance": 2.53663315697643e-09,
+  "max_identity": 1.785652386620583e-07
+}

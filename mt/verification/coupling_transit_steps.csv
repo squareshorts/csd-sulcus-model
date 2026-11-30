@@ -1,0 +1,7 @@
+depth_scale,gain,distance_norm,oxygen,dipole_only,dynamic,intact,dipole_delta_steps,transport_delta_steps
+0.0,1.5,True,1.0,2508,2511,2509,-1,2
+0.25,0.0,True,1.0,3131,3135,3131,0,4
+0.25,1.5,False,1.0,3137,3141,3144,-7,-3
+0.25,1.5,True,0.4,2839,2841,2840,-1,1
+0.25,3.0,True,1.0,3133,3137,3135,-2,2
+0.5,1.5,True,1.0,4284,4321,4286,-2,35

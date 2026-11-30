@@ -1,0 +1,1 @@
+{'name': 'nx23_ny21_dt0.05_depth2.4_sigma1.5_depth_scale0.5_oxygen1.0_modeintact_delay15.0_gain1.5_distance_normTrue_shamFalse_D0.015_restore0.005_reservoir0.003_adapt115.0_intervalNone_strength1.0_k_depol0.25', 'status': 'ok', 'recruited': 1.0, 'recovered': 1.0, 'speed': np.float64(1.755542408528764), 'speed2': nan, 'min_env': 1.0, 'runtime_s': 26.89, 'error': None}

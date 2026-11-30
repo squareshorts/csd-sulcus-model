@@ -1,0 +1,12 @@
+{
+  "exact_peak_local_fraction": 0.916,
+  "exact_peak_local_amplitude": 0.10702690539662707,
+  "exact_peak_local_floor": 0.08399999999999996,
+  "sampled_peak_local_fraction": 0.9147277777777778,
+  "sampled_local_minimum": 0.10826714580579844,
+  "sampled_local_floor": 0.0852722222222222,
+  "sampled_surface_minimum": 0.5649686648651757,
+  "sampled_surface_floor": 0.553750605262644,
+  "independent_peak_local_amplitude": 0.29082445366868115,
+  "independent_sampled_surface_minimum": 0.7443336690869521
+}

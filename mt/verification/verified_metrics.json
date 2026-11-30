@@ -1,0 +1,285 @@
+{
+  "geometry": {
+    "runs": 39,
+    "max_amount_residual": 4.555123458916345e-14,
+    "shams": 0
+  },
+  "grid": [
+    {
+      "nx": 23,
+      "ny": 21,
+      "dt": 0.05,
+      "dipole_only": 2.402380192514139,
+      "intact": 2.4016133938570965,
+      "no_dipole": 2.403147480981885,
+      "mt_change_pct": 0.03192848020432404
+    },
+    {
+      "nx": 33,
+      "ny": 41,
+      "dt": 0.025,
+      "dipole_only": 2.7551280713856765,
+      "intact": 2.754623746276508,
+      "no_dipole": NaN,
+      "mt_change_pct": 0.01830831197364713
+    },
+    {
+      "nx": 33,
+      "ny": 41,
+      "dt": 0.05,
+      "dipole_only": 2.7510986336213104,
+      "intact": 2.7510986336213104,
+      "no_dipole": 2.7521048876935925,
+      "mt_change_pct": 0.0
+    },
+    {
+      "nx": 45,
+      "ny": 61,
+      "dt": 0.05,
+      "dipole_only": 2.841485937671557,
+      "intact": 2.8404132740484265,
+      "no_dipole": 2.841485937671557,
+      "mt_change_pct": 0.03776435045317328
+    }
+  ],
+  "controls": {
+    "runs": 7,
+    "max_amount_residual": 5.1608609048208645e-14,
+    "shams": 2
+  },
+  "timing": [
+    {
+      "mode": "dipole_only",
+      "delay": 0.0,
+      "transit_steps": 3132,
+      "change_steps": -1,
+      "median_mt_at_arrival": 0.2558437840574759
+    },
+    {
+      "mode": "dynamic",
+      "delay": 0.0,
+      "transit_steps": 3234,
+      "change_steps": 101,
+      "median_mt_at_arrival": 0.256883992763786
+    },
+    {
+      "mode": "dipole_only",
+      "delay": 5.0,
+      "transit_steps": 3132,
+      "change_steps": -1,
+      "median_mt_at_arrival": 1.0
+    },
+    {
+      "mode": "dynamic",
+      "delay": 5.0,
+      "transit_steps": 3217,
+      "change_steps": 84,
+      "median_mt_at_arrival": 1.0
+    },
+    {
+      "mode": "dipole_only",
+      "delay": 30.0,
+      "transit_steps": 3132,
+      "change_steps": -1,
+      "median_mt_at_arrival": 1.0
+    },
+    {
+      "mode": "dynamic",
+      "delay": 30.0,
+      "transit_steps": 3131,
+      "change_steps": -2,
+      "median_mt_at_arrival": 1.0
+    },
+    {
+      "mode": "dynamic",
+      "delay": 15.0,
+      "transit_steps": 3136,
+      "change_steps": 3,
+      "median_mt_at_arrival": 1.0
+    }
+  ],
+  "coupling": {
+    "runs": 18,
+    "max_amount_residual": 4.0064578076898815e-14,
+    "shams": 0
+  },
+  "panel": {
+    "n": 13,
+    "intact_speed_range": [
+      2.179189150743054,
+      3.081664098613251
+    ],
+    "dipole_transit_step_range": [
+      -4,
+      0
+    ],
+    "no_dipole_transit_step_range": [
+      -8,
+      0
+    ],
+    "flat_speed": 3.081664098613251,
+    "max_fold_slowing_pct": 29.28531205838789
+  },
+  "recovery": [
+    {
+      "oxygen": 1.0,
+      "mode": "intact",
+      "nadir": 1.0,
+      "half_s": NaN,
+      "local_recovery_time": 204.3,
+      "local_m_at_recovery": 1.0,
+      "local_m_power_at_recovery": 1.0,
+      "final_K_difference": 0.037695709672413535,
+      "max_ion_difference": 2.4172937651915163
+    },
+    {
+      "oxygen": 1.0,
+      "mode": "dipole_only",
+      "nadir": 0.392343131984402,
+      "half_s": 182.53684546751612,
+      "local_recovery_time": 204.3,
+      "local_m_at_recovery": 0.4773789212555676,
+      "local_m_power_at_recovery": 0.3298335720364834,
+      "final_K_difference": 0.03769751337161864,
+      "max_ion_difference": 2.4172683677986413
+    },
+    {
+      "oxygen": 1.0,
+      "mode": "uncoupled",
+      "nadir": 0.39234487826534553,
+      "half_s": 176.09953369742414,
+      "local_recovery_time": 204.3,
+      "local_m_at_recovery": 0.4773852488951501,
+      "local_m_power_at_recovery": 0.32984012995553613,
+      "final_K_difference": 0.037695709672413535,
+      "max_ion_difference": 2.4172937651915163
+    },
+    {
+      "oxygen": 0.4,
+      "mode": "intact",
+      "nadir": 1.0,
+      "half_s": NaN,
+      "local_recovery_time": 205.70000000000002,
+      "local_m_at_recovery": 1.0,
+      "local_m_power_at_recovery": 1.0,
+      "final_K_difference": 0.09158294824854041,
+      "max_ion_difference": 4.339246163466413
+    },
+    {
+      "oxygen": 0.4,
+      "mode": "dipole_only",
+      "nadir": 0.08321666143813926,
+      "half_s": 1130.8701842446571,
+      "local_recovery_time": 205.70000000000002,
+      "local_m_at_recovery": 0.14533873723179513,
+      "local_m_power_at_recovery": 0.05540794891466371,
+      "final_K_difference": 0.09161603655455375,
+      "max_ion_difference": 4.341857695372937
+    }
+  ],
+  "coupling_transit_steps": [
+    {
+      "depth_scale": 0.0,
+      "gain": 1.5,
+      "distance_norm": true,
+      "oxygen": 1.0,
+      "dipole_delta_steps": -1,
+      "transport_delta_steps": 2
+    },
+    {
+      "depth_scale": 0.25,
+      "gain": 0.0,
+      "distance_norm": true,
+      "oxygen": 1.0,
+      "dipole_delta_steps": 0,
+      "transport_delta_steps": 4
+    },
+    {
+      "depth_scale": 0.25,
+      "gain": 1.5,
+      "distance_norm": false,
+      "oxygen": 1.0,
+      "dipole_delta_steps": -7,
+      "transport_delta_steps": -3
+    },
+    {
+      "depth_scale": 0.25,
+      "gain": 1.5,
+      "distance_norm": true,
+      "oxygen": 0.4,
+      "dipole_delta_steps": -1,
+      "transport_delta_steps": 1
+    },
+    {
+      "depth_scale": 0.25,
+      "gain": 3.0,
+      "distance_norm": true,
+      "oxygen": 1.0,
+      "dipole_delta_steps": -2,
+      "transport_delta_steps": 2
+    },
+    {
+      "depth_scale": 0.5,
+      "gain": 1.5,
+      "distance_norm": true,
+      "oxygen": 1.0,
+      "dipole_delta_steps": -2,
+      "transport_delta_steps": 35
+    }
+  ],
+  "spectral": {
+    "n": 1405,
+    "median_residual_40Hz": -0.1159848104417359,
+    "median_phase_10Hz": -22.23387957329116
+  },
+  "cable": [
+    {
+      "input": "Coherent",
+      "n": 5184,
+      "n_below_20": 401,
+      "min_neck_ge_02": 0.2293452511419166,
+      "n_neck_ge_02": 3240,
+      "max_balance": 2.6042867769759472e-09,
+      "max_identity": 1.073973747957242e-07
+    },
+    {
+      "input": "Independent",
+      "n": 5184,
+      "n_below_20": 371,
+      "min_neck_ge_02": 0.2313467837343624,
+      "n_neck_ge_02": 3240,
+      "max_balance": 2.6042867769759472e-09,
+      "max_identity": 1.073973747957242e-07
+    }
+  ],
+  "recurrence": {
+    "with_restriction_crossings": 0,
+    "with_restriction_runs": 12,
+    "without_restriction_runs": [
+      {
+        "oxygen": 0.4,
+        "mode": "intact",
+        "speed": 3.0622108789225817,
+        "speed2": 1.778258500247428
+      },
+      {
+        "oxygen": 1.0,
+        "mode": "intact",
+        "speed": 2.7411339949040943,
+        "speed2": 1.7559745591415703
+      },
+      {
+        "oxygen": 1.0,
+        "mode": "dipole_only",
+        "speed": 2.747583721950928,
+        "speed2": 1.7701714226818754
+      },
+      {
+        "oxygen": 0.4,
+        "mode": "dipole_only",
+        "speed": 3.072955478497748,
+        "speed2": 1.8057573430347595
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "title": "CSD Sulcus Model",
-  "version": "0.2.0",
+  "title": "Dendritic structural dynamics in spreading depolarization: biophysical constraints on spreading depression — model and analysis code",
+  "version": "0.7.3",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
@@ -9,23 +9,22 @@
     {
       "name": "Pereira, Antonio",
       "orcid": "0000-0002-0808-1058",
-      "affiliation": "Institute of Technology, Federal University of Para (UFPA)",
-      "type": "ProjectMember"
+      "affiliation": "Institute of Technology, Federal University of Para (UFPA)"
     },
     {
       "name": "Guedes, Rubem",
       "orcid": "0000-0002-2396-4019",
-      "affiliation": "Department of Nutrition, Federal University of Pernambuco (UFPE)",
-      "type": "ProjectMember"
+      "affiliation": "Department of Nutrition, Federal University of Pernambuco (UFPE)"
     }
   ],
   "keywords": [
     "cortical spreading depolarization",
     "spreading depression",
-    "sulcus",
-    "tensor diffusion",
-    "reaction-diffusion",
+    "microtubules",
+    "dendritic beading",
+    "dendritic cable theory",
+    "electrodiffusion",
     "computational neuroscience"
   ],
-  "description": "Reproducible cortical spreading depolarization modeling with scalar and orientation-aware tensor coupling in folded cortical geometry."
+  "description": "Computational materials for the study of dendritic structural dynamics in spreading depolarization. Includes a folded cortical surface model, cytoskeletal disruption and recovery, passive dendritic cable transfer, source-coherence and spatial-integration calculations, the additional 504 diameter-constrained configurations, numerical summaries and reproducibility scripts. The preceding folded-cortex model is retained for provenance; this release concerns the cytoskeletal extension."
 }

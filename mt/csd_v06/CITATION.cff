@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Current computational materials; new DOI and deposit contributors pending confirmation. The supplied upstream software authors are retained here for attribution."
+message: "Cite the version-specific Zenodo DOI assigned to the cytoskeletal release."
 title: "Dendritic structural dynamics in spreading depolarization: computational materials"
 type: software
-version: 0.7.2
+version: 0.7.3
 license: "MIT"
 abstract: "Surface electrodiffusion, structural recovery, passive dendritic transfer and source-mixing calculations for spreading depolarization."
 authors:

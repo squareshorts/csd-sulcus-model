@@ -1,4 +1,12 @@
-# CSD Sulcus Model
+# Dendritic structural dynamics in spreading depolarization — v0.7.3
+
+This release accompanies the study *Dendritic structural dynamics in spreading depolarization: biophysical constraints on spreading depression*. The cytoskeletal model, simulation results, figures and reproduction instructions are in [`mt/`](mt/README.md). The new diameter-constrained cable analysis is in [`mt/verification/morphology_sensitivity/`](mt/verification/morphology_sensitivity/README.md).
+
+Cite the version-specific Zenodo DOI assigned to this release. The previous folded-cortex study is separately preserved at https://doi.org/10.5281/zenodo.21384241. Its source files and manuscript are retained below for provenance.
+
+---
+
+## Earlier folded-cortex model
 
 This repository contains a reproducible cortical spreading depolarization (CSD) modeling workflow for studying sulcal slowing in folded cortex. The project supports isotropic scalar coupling reductions, orientation-aware tensor transport, a physiology-constrained tensor extension tied to conservative cortical anisotropy priors, and a reduced biophysical potassium-buffer SD model for checking whether the scalar-versus-tensor ordering survives beyond Barkley kinetics.
 

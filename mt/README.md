@@ -1,6 +1,6 @@
 # Computational materials for dendritic structural dynamics in spreading depolarization
 
-Release 0.7.2. The paper examines the timing and strength of structural feedback on depolarization propagation and the conditional electrical attenuation of beaded dendrites. The source and numerical results are under `csd_v06/`; the directory name is retained for path compatibility. Five manuscript figures are under `figures/`. The original JTB model is cited in the manuscript at https://doi.org/10.5281/zenodo.21384241. The present release has no DOI until its own deposit is completed. The CFF authors are retained from the supplied software attribution, pending confirmation of the new article and deposit author list.
+Release 0.7.3. The paper examines the timing and strength of structural feedback on depolarization propagation and the conditional electrical attenuation of beaded dendrites. The source and numerical results are under `csd_v06/`; the directory name is retained for path compatibility. Five manuscript figures are under `figures/`. The original JTB model is cited in the manuscript at https://doi.org/10.5281/zenodo.21384241. Cite the version-specific Zenodo DOI assigned to the present release. The software author attribution follows the supplied citation metadata.
 
 ## Verify the supplied results
 

@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the software record below."
-title: "CSD Sulcus Model"
+message: "Cite the version-specific Zenodo DOI assigned to this release."
+title: "Dendritic structural dynamics in spreading depolarization: biophysical constraints on spreading depression — model and analysis code"
 type: software
-version: 0.2.0
-doi: 10.5281/zenodo.19410880
+version: 0.7.3
 license: "MIT"
-abstract: "Reproducible cortical spreading depolarization modeling with scalar and orientation-aware tensor coupling in folded cortical geometry."
+abstract: "Computational materials for the study of dendritic structural dynamics in spreading depolarization. Includes a folded cortical surface model, cytoskeletal disruption and recovery, passive dendritic cable transfer, source-coherence and spatial-integration calculations, the additional 504 diameter-constrained configurations, numerical summaries and reproducibility scripts. The preceding folded-cortex model is retained for provenance; this release concerns the cytoskeletal extension."
 authors:
   - family-names: "Pereira"
     given-names: "Antonio"
@@ -22,7 +21,8 @@ url: "https://github.com/squareshorts/csd-sulcus-model"
 keywords:
   - cortical spreading depolarization
   - spreading depression
-  - sulcus
-  - tensor diffusion
-  - reaction diffusion
+  - microtubules
+  - dendritic beading
+  - dendritic cable theory
+  - electrodiffusion
   - computational neuroscience

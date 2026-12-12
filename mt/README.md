@@ -48,3 +48,8 @@ The timing sweep establishes weak dipole-only effects and stronger transport-cou
 The manuscript author list, declarations and new deposit DOI require author confirmation.
 
 The documented v07 stage lists are checked against the archived simulation configurations by `test_v07_driver.py`. The verification commands do not integrate new waves. Exploratory output copies from earlier projects and the superseded solver patch are excluded from this release; the `results/` and `reference/` trees retain the scientific data and comparison code used here.
+
+
+## Additional morphology sensitivity (v0.7.3)
+
+See [diameter-constrained cable calculations](verification/morphology_sensitivity/README.md) for the additional 504 cases, numerical summary and reproduction command. Existing surface and cable results are retained.

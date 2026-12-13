@@ -1,6 +1,10 @@
-# Dendritic structural dynamics in spreading depolarization — v0.7.3
+# Dendritic structural dynamics in spreading depolarization — v0.7.4
 
 This release accompanies the study *Dendritic structural dynamics in spreading depolarization: biophysical constraints on spreading depression*. The cytoskeletal model, simulation results, figures and reproduction instructions are in [`mt/`](mt/README.md). The new diameter-constrained cable analysis is in [`mt/verification/morphology_sensitivity/`](mt/verification/morphology_sensitivity/README.md).
+
+Computational models and reproducible analyses of dendritic structural changes during spreading depolarization. Version 0.7.4 adds nine full-solver runs comparing dipole source formulations and controls, 30 simulations varying extracellular compression and feedback timing, extracellular voltage calculations for 1,512 passive cable configurations, and 120 electrode and source-depth combinations. The release includes simulation outputs, analysis scripts and numerical verification checks. The models use synthetic geometries and prescribed physiological parameters.
+
+See [the additional analyses](mt/extension/README.md) for inputs, outputs and reproduction commands. The solver is unchanged from [v0.7.3](https://doi.org/10.5281/zenodo.25136523).
 
 Cite the version-specific Zenodo DOI assigned to this release. The previous folded-cortex study is separately preserved at https://doi.org/10.5281/zenodo.21384241. Its source files and manuscript are retained below for provenance.
 
